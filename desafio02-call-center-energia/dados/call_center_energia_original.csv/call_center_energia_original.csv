@@ -1,0 +1,484 @@
+id_chamada,motivo,turno,tme_seg,tma_seg,resolvido_1_ligacao
+5001,Ouvidoria,Noite,208.0,347.0,Sim
+5002,Segunda Via,Manha,298.0,113.0,Sim
+5003,Religacao,Manha,205.0,302.0,Nao
+5004,Segunda Via,Manha,117.0,209.0,Sim
+5005,Falta de Energia,Manha,142.0,256.0,Sim
+5006,Ouvidoria,Manha,289.0,297.0,Sim
+5007,Ouvidoria,Manha,202.0,375.0,Sim
+5008,Segunda Via,Tarde,106.0,138.0,Sim
+5009,Ouvidoria,Manha,,446.0,Sim
+5010,Falta de Energia,Manha,322.0,280.0,Sim
+5011,Religacao,Noite,256.0,249.0,Sim
+5012,Religacao,Noite,220.0,316.0,Nao
+5013,Segunda Via,Tarde,180.0,209.0,Sim
+5014,Falta de Energia,Manha,285.0,277.0,Sim
+5015,Ouvidoria,Tarde,164.0,487.0,Sim
+5016,Segunda Via,Tarde,126.0,209.0,Sim
+5017,Segunda Via,Tarde,194.0,289.0,Sim
+5018,Segunda Via,Manha,41.0,135.0,Sim
+5019,Religacao,Manha,206.0,268.0,Sim
+5020,Falta de Energia,Noite,310.0,281.0,Sim
+5021,Segunda Via,Manha,216.0,103.0,Sim
+5022,Segunda Via,Manha,150.0,110.0,Sim
+5023,Falta de Energia,Tarde,241.0,,Sim
+5024,Falta de Energia,Tarde,295.0,348.0,Sim
+5025,Religacao,Tarde,172.0,228.0,Sim
+5026,Religacao,Noite,181.0,246.0,Nao
+5027,Religacao,Tarde,281.0,341.0,Sim
+5028,Segunda Via,Tarde,125.0,170.0,Sim
+5029,Ouvidoria,Manha,223.0,389.0,Sim
+5030,Religacao,Tarde,245.0,318.0,Sim
+5031,Falta de Energia,Manha,305.0,276.0,Nao
+5032,Segunda Via,Manha,121.0,216.0,Sim
+5033,Ouvidoria,Manha,144.0,390.0,Nao
+5034,Religacao,Manha,308.0,262.0,Sim
+5035,Segunda Via,Tarde,246.0,161.0,Sim
+5036,Segunda Via,Tarde,134.0,144.0,Sim
+5037,Segunda Via,Manha,195.0,187.0,Nao
+5038,Ouvidoria,Noite,210.0,536.0,Sim
+5039,Religacao,Manha,239.0,304.0,Nao
+5040,Segunda Via,Noite,202.0,178.0,Nao
+5041,Segunda Via,Manha,195.0,264.0,Nao
+5042,Falta de Energia,Tarde,258.0,190.0,Sim
+5043,Segunda Via,Manha,188.0,189.0,Sim
+5044,Falta de Energia,Manha,299.0,261.0,Sim
+5045,Falta de Energia,Tarde,,232.0,Sim
+5046,Falta de Energia,Tarde,252.0,273.0,Nao
+5047,Falta de Energia,Noite,195.0,299.0,Nao
+5048,Religacao,Tarde,295.0,189.0,Sim
+5049,Falta de Energia,Manha,332.0,317.0,Sim
+5050,Segunda Via,Manha,219.0,74.0,Sim
+5051,Segunda Via,Tarde,269.0,213.0,Sim
+5052,Ouvidoria,Noite,203.0,453.0,Nao
+5053,Segunda Via,Noite,100.0,311.0,Sim
+5054,Religacao,Tarde,212.0,302.0,Sim
+5055,Falta de Energia,Manha,235.0,284.0,Sim
+5056,Segunda Via,Manha,119.0,143.0,Nao
+5057,Ouvidoria,Tarde,178.0,447.0,Nao
+5058,Falta de Energia,Tarde,299.0,337.0,Sim
+5059,Ouvidoria,Noite,112.0,328.0,Sim
+5060,Falta de Energia,Tarde,268.0,197.0,Sim
+5061,Religacao,Manha,207.0,307.0,Sim
+5062,Falta de Energia,Manha,373.0,335.0,Sim
+5063,Falta de Energia,Tarde,243.0,232.0,Sim
+5064,Falta de Energia,Noite,281.0,398.0,Sim
+5065,Ouvidoria,Tarde,281.0,435.0,Sim
+5066,Religacao,Manha,256.0,235.0,Sim
+5067,Religacao,Tarde,271.0,243.0,Sim
+5068,Segunda Via,Noite,15.0,213.0,Sim
+5069,Falta de Energia,Tarde,289.0,299.0,Nao
+5070,Segunda Via,Manha,150.0,166.0,Sim
+5071,Segunda Via,Manha,150.0,235.0,Sim
+5072,Ouvidoria,Tarde,308.0,353.0,Sim
+5073,Segunda Via,Manha,138.0,197.0,Nao
+5074,Religacao,Manha,177.0,277.0,Sim
+5075,Segunda Via,Noite,178.0,255.0,Sim
+5076,Ouvidoria,Manha,150.0,446.0,Sim
+5077,Ouvidoria,Manha,335.0,476.0,Sim
+5078,Ouvidoria,Tarde,176.0,484.0,Sim
+5079,Falta de Energia,Manha,394.0,390.0,Sim
+5080,Ouvidoria,Tarde,193.0,374.0,Nao
+5081,Segunda Via,Manha,203.0,167.0,Nao
+5082,Segunda Via,Tarde,163.0,174.0,Nao
+5083,Segunda Via,Manha,177.0,310.0,Sim
+5084,Falta de Energia,Noite,261.0,386.0,Nao
+5085,Ouvidoria,Tarde,236.0,457.0,Sim
+5086,Segunda Via,Manha,233.0,223.0,Sim
+5087,Falta de Energia,Manha,327.0,318.0,Sim
+5088,Religacao,Manha,118.0,352.0,Sim
+5089,Falta de Energia,Manha,142.0,306.0,Sim
+5090,Segunda Via,Tarde,274.0,235.0,Nao
+5091,Religacao,Manha,87.0,289.0,Sim
+5092,Segunda Via,Noite,114.0,129.0,Sim
+5093,Falta de Energia,Noite,196.0,392.0,Sim
+5094,Segunda Via,Tarde,109.0,226.0,Sim
+5095,Segunda Via,Manha,119.0,189.0,Sim
+5096,Segunda Via,Manha,287.0,125.0,Sim
+5097,Falta de Energia,Tarde,319.0,363.0,Sim
+5098,Falta de Energia,Manha,228.0,275.0,Nao
+5099,Ouvidoria,Tarde,273.0,349.0,Sim
+5100,Segunda Via,Tarde,155.0,263.0,Sim
+5101,Segunda Via,Manha,281.0,182.0,Sim
+5102,Religacao,Manha,219.0,285.0,Sim
+5103,Segunda Via,Tarde,48.0,233.0,Sim
+5104,Falta de Energia,Tarde,361.0,405.0,Sim
+5105,Segunda Via,Tarde,246.0,115.0,Sim
+5106,Segunda Via,Manha,276.0,74.0,Sim
+5107,Segunda Via,Noite,152.0,254.0,Sim
+5108,Falta de Energia,Manha,180.0,290.0,Nao
+5109,Segunda Via,Tarde,80.0,198.0,Sim
+5110,Falta de Energia,Manha,267.0,366.0,Sim
+5111,Ouvidoria,Tarde,238.0,521.0,Sim
+5112,Segunda Via,Manha,139.0,136.0,Nao
+5113,Religacao,Tarde,214.0,232.0,Sim
+5114,Segunda Via,Tarde,72.0,50.0,Nao
+5115,Segunda Via,Noite,68.0,202.0,Sim
+5116,Falta de Energia,Tarde,209.0,312.0,Sim
+5117,Falta de Energia,Noite,208.0,316.0,Sim
+5118,Religacao,Manha,113.0,379.0,Sim
+5119,Falta de Energia,Tarde,367.0,241.0,Nao
+5120,Falta de Energia,Tarde,194.0,209.0,Sim
+5121,Ouvidoria,Manha,210.0,357.0,Sim
+5122,Segunda Via,Tarde,159.0,224.0,Nao
+5123,Segunda Via,Tarde,87.0,81.0,Nao
+5124,Religacao,Noite,197.0,190.0,Sim
+5125,Falta de Energia,Tarde,306.0,340.0,Sim
+5126,Segunda Via,Noite,157.0,105.0,Sim
+5127,Falta de Energia,Manha,235.0,262.0,Sim
+5128,Religacao,Manha,155.0,185.0,Sim
+5129,Falta de Energia,Tarde,231.0,346.0,Sim
+5130,Segunda Via,Manha,130.0,128.0,Sim
+5131,Ouvidoria,Manha,246.0,466.0,Sim
+5132,Segunda Via,Noite,112.0,137.0,Sim
+5133,Segunda Via,Tarde,131.0,192.0,Nao
+5134,Falta de Energia,Noite,190.0,251.0,Sim
+5135,Falta de Energia,Noite,284.0,357.0,Sim
+5136,Ouvidoria,Manha,319.0,252.0,Sim
+5137,Ouvidoria,Manha,298.0,555.0,Nao
+5138,Ouvidoria,Tarde,258.0,439.0,Sim
+5139,Segunda Via,Manha,186.0,96.0,Nao
+5140,Segunda Via,Tarde,229.0,124.0,Sim
+5141,Falta de Energia,Tarde,224.0,300.0,Sim
+5142,Religacao,Manha,136.0,264.0,Sim
+5143,Segunda Via,Manha,151.0,130.0,Sim
+5144,Falta de Energia,Tarde,254.0,385.0,Sim
+5145,Falta de Energia,Noite,203.0,299.0,Sim
+5146,Segunda Via,Manha,146.0,130.0,Sim
+5147,Religacao,Tarde,168.0,261.0,Nao
+5148,Religacao,Tarde,199.0,321.0,Sim
+5149,Falta de Energia,Noite,182.0,215.0,Sim
+5150,Ouvidoria,Manha,194.0,365.0,Nao
+5151,Religacao,Manha,,334.0,Sim
+5152,Religacao,Tarde,210.0,284.0,Nao
+5153,Falta de Energia,Manha,272.0,316.0,Nao
+5154,Falta de Energia,Tarde,186.0,439.0,Sim
+5155,Religacao,Manha,206.0,368.0,Sim
+5156,Ouvidoria,Tarde,196.0,341.0,Sim
+5157,Falta de Energia,Tarde,285.0,217.0,Sim
+5158,Falta de Energia,Manha,257.0,340.0,Sim
+5159,Falta de Energia,Tarde,257.0,374.0,Nao
+5160,Religacao,Tarde,236.0,246.0,Sim
+5161,Religacao,Manha,217.0,292.0,Nao
+5162,Falta de Energia,Manha,280.0,266.0,Sim
+5163,Falta de Energia,Tarde,245.0,365.0,Sim
+5164,Segunda Via,Tarde,95.0,101.0,Sim
+5165,Falta de Energia,Tarde,292.0,328.0,Sim
+5166,Ouvidoria,Manha,177.0,463.0,Sim
+5167,Segunda Via,Manha,129.0,168.0,Nao
+5168,Falta de Energia,Tarde,203.0,313.0,Nao
+5169,Segunda Via,Tarde,167.0,186.0,Nao
+5170,Falta de Energia,Manha,414.0,372.0,Sim
+5171,Religacao,Tarde,115.0,213.0,Sim
+5172,Ouvidoria,Manha,294.0,501.0,Sim
+5173,Segunda Via,Manha,163.0,78.0,Nao
+5174,Falta de Energia,Manha,401.0,395.0,Sim
+5175,Religacao,Manha,71.0,285.0,Nao
+5176,Segunda Via,Manha,117.0,239.0,Sim
+5177,Falta de Energia,Noite,260.0,391.0,Sim
+5178,Falta de Energia,Tarde,264.0,341.0,Sim
+5179,Segunda Via,Manha,193.0,270.0,Sim
+5180,Religacao,Tarde,87.0,306.0,Sim
+5181,Falta de Energia,Tarde,247.0,317.0,Sim
+5182,Religacao,Manha,177.0,330.0,Nao
+5183,Falta de Energia,Manha,409.0,403.0,Nao
+5184,Religacao,Noite,176.0,148.0,Sim
+5185,Religacao,Noite,178.0,277.0,Sim
+5186,Falta de Energia,Tarde,250.0,176.0,Sim
+5187,Falta de Energia,Tarde,349.0,319.0,Sim
+5188,Falta de Energia,Manha,297.0,316.0,Nao
+5189,Falta de Energia,Manha,311.0,310.0,Sim
+5190,Segunda Via,Tarde,90.0,262.0,Sim
+5191,Segunda Via,Manha,225.0,258.0,Sim
+5192,Segunda Via,Tarde,197.0,239.0,Sim
+5193,Falta de Energia,Noite,167.0,136.0,Sim
+5194,Ouvidoria,Tarde,188.0,519.0,Sim
+5195,Falta de Energia,Tarde,283.0,273.0,Sim
+5196,Religacao,Tarde,176.0,84.0,Sim
+5197,Segunda Via,Manha,115.0,195.0,Nao
+5198,Ouvidoria,Manha,265.0,410.0,Sim
+5199,Ouvidoria,Manha,296.0,,Nao
+5200,Segunda Via,Tarde,141.0,281.0,Nao
+5201,Segunda Via,Noite,81.0,166.0,Sim
+5202,Segunda Via,Tarde,164.0,123.0,Sim
+5203,Falta de Energia,Tarde,249.0,376.0,Sim
+5204,Religacao,Manha,194.0,198.0,Sim
+5205,Ouvidoria,Manha,280.0,490.0,Nao
+5206,Segunda Via,Tarde,221.0,119.0,Sim
+5207,Ouvidoria,Tarde,308.0,470.0,Sim
+5208,Falta de Energia,Tarde,274.0,440.0,Nao
+5209,Falta de Energia,Tarde,247.0,379.0,Nao
+5210,Ouvidoria,Tarde,236.0,379.0,Sim
+5211,Ouvidoria,Tarde,249.0,317.0,Sim
+5212,Segunda Via,Manha,207.0,155.0,Sim
+5213,Segunda Via,Manha,157.0,80.0,Nao
+5214,Segunda Via,Manha,167.0,278.0,Nao
+5215,Falta de Energia,Tarde,282.0,381.0,Sim
+5216,Segunda Via,Tarde,87.0,45.0,Sim
+5217,Ouvidoria,Noite,196.0,396.0,Sim
+5218,Segunda Via,Manha,184.0,217.0,Sim
+5219,Religacao,Manha,257.0,327.0,Sim
+5220,Falta de Energia,Tarde,278.0,237.0,Sim
+5221,Religacao,Manha,179.0,267.0,Nao
+5222,Segunda Via,Manha,98.0,109.0,Sim
+5223,Ouvidoria,Tarde,185.0,400.0,Sim
+5224,Falta de Energia,Manha,207.0,366.0,Sim
+5225,Segunda Via,Tarde,75.0,52.0,Sim
+5226,Falta de Energia,Tarde,215.0,314.0,Sim
+5227,Religacao,Manha,176.0,318.0,Nao
+5228,Falta de Energia,Tarde,287.0,203.0,Sim
+5229,Religacao,Manha,193.0,207.0,Nao
+5230,Religacao,Tarde,172.0,364.0,Sim
+5231,Falta de Energia,Tarde,265.0,314.0,Sim
+5232,Segunda Via,Manha,116.0,245.0,Sim
+5233,Falta de Energia,Tarde,184.0,355.0,Sim
+5234,Ouvidoria,Manha,214.0,512.0,Sim
+5235,Falta de Energia,Tarde,197.0,378.0,Sim
+5236,Ouvidoria,Manha,336.0,428.0,Sim
+5237,Falta de Energia,Manha,366.0,271.0,Sim
+5238,Falta de Energia,Tarde,253.0,362.0,Sim
+5239,Religacao,Tarde,203.0,201.0,Sim
+5240,Falta de Energia,Manha,367.0,272.0,Sim
+5241,Segunda Via,Tarde,220.0,155.0,Sim
+5242,Segunda Via,Tarde,198.0,163.0,Sim
+5243,Ouvidoria,Tarde,272.0,348.0,Sim
+5244,Religacao,Manha,276.0,257.0,Sim
+5245,Ouvidoria,Noite,135.0,475.0,Sim
+5246,Religacao,Noite,35.0,153.0,Sim
+5247,Falta de Energia,Tarde,214.0,176.0,Sim
+5248,Ouvidoria,Manha,280.0,382.0,Sim
+5249,Falta de Energia,Manha,233.0,316.0,Sim
+5250,Religacao,Manha,185.0,290.0,Sim
+5251,Falta de Energia,Noite,224.0,331.0,Sim
+5252,Falta de Energia,Manha,281.0,306.0,Sim
+5253,Segunda Via,Manha,104.0,315.0,Sim
+5254,Segunda Via,Tarde,127.0,229.0,Sim
+5255,Falta de Energia,Manha,335.0,319.0,Sim
+5256,Segunda Via,Manha,198.0,225.0,Nao
+5257,Segunda Via,Manha,164.0,203.0,Sim
+5258,Falta de Energia,Tarde,248.0,301.0,Sim
+5259,Segunda Via,Tarde,220.0,203.0,Sim
+5260,Religacao,Manha,302.0,238.0,Sim
+5261,Falta de Energia,Manha,229.0,286.0,Nao
+5262,Falta de Energia,Tarde,225.0,398.0,Sim
+5263,Falta de Energia,Tarde,231.0,202.0,Nao
+5264,Falta de Energia,Tarde,292.0,276.0,Sim
+5265,Falta de Energia,Manha,283.0,268.0,Nao
+5266,Ouvidoria,Tarde,211.0,462.0,Sim
+5267,Segunda Via,Tarde,230.0,110.0,Nao
+5268,Falta de Energia,Noite,250.0,327.0,Nao
+5269,Ouvidoria,Tarde,183.0,444.0,Sim
+5270,Falta de Energia,Noite,225.0,356.0,Nao
+5271,Falta de Energia,Manha,277.0,369.0,Sim
+5272,Falta de Energia,Tarde,342.0,316.0,Nao
+5273,Falta de Energia,Noite,119.0,273.0,Sim
+5274,Falta de Energia,Tarde,256.0,312.0,Sim
+5275,Segunda Via,Manha,174.0,80.0,Sim
+5276,Religacao,Manha,277.0,331.0,Sim
+5277,Segunda Via,Manha,164.0,121.0,Sim
+5278,Ouvidoria,Tarde,272.0,405.0,Sim
+5279,Religacao,Manha,253.0,235.0,Sim
+5280,Ouvidoria,Manha,159.0,548.0,Sim
+5281,Religacao,Tarde,152.0,225.0,Nao
+5282,Segunda Via,Tarde,103.0,167.0,Nao
+5283,Falta de Energia,Tarde,263.0,397.0,Sim
+5284,Falta de Energia,Manha,210.0,336.0,Sim
+5285,Falta de Energia,Manha,304.0,270.0,Sim
+5286,Falta de Energia,Manha,263.0,375.0,Nao
+5287,Segunda Via,Manha,173.0,166.0,Sim
+5288,Falta de Energia,Noite,96.0,362.0,Nao
+5289,Segunda Via,Tarde,154.0,266.0,Sim
+5290,Segunda Via,Manha,176.0,136.0,Nao
+5291,Segunda Via,Manha,82.0,113.0,Sim
+5292,Falta de Energia,Tarde,242.0,273.0,Nao
+5293,Religacao,Tarde,209.0,299.0,Sim
+5294,Religacao,Tarde,294.0,390.0,Sim
+5295,Falta de Energia,Noite,184.0,351.0,Sim
+5296,Segunda Via,Manha,162.0,230.0,Sim
+5297,Religacao,Tarde,133.0,236.0,Nao
+5298,Falta de Energia,Noite,248.0,316.0,Sim
+5299,Segunda Via,Tarde,56.0,202.0,Sim
+5300,Falta de Energia,Manha,244.0,195.0,Nao
+5301,Religacao,Manha,209.0,238.0,Sim
+5302,Segunda Via,Noite,97.0,152.0,Sim
+5303,Falta de Energia,Manha,256.0,317.0,Sim
+5304,Falta de Energia,Tarde,231.0,379.0,Sim
+5305,Segunda Via,Tarde,94.0,195.0,Sim
+5306,Falta de Energia,Manha,327.0,370.0,Sim
+5307,Religacao,Manha,202.0,302.0,Sim
+5308,Religacao,Manha,127.0,300.0,Sim
+5309,Segunda Via,Manha,183.0,158.0,Sim
+5310,Falta de Energia,Tarde,282.0,305.0,Sim
+5311,Segunda Via,Tarde,205.0,189.0,Sim
+5312,Religacao,Tarde,276.0,241.0,Sim
+5313,Segunda Via,Manha,,206.0,Nao
+5314,Falta de Energia,Tarde,333.0,261.0,Sim
+5315,Falta de Energia,Tarde,273.0,369.0,Sim
+5316,Segunda Via,Manha,195.0,183.0,Nao
+5317,Religacao,Tarde,157.0,178.0,Sim
+5318,Segunda Via,Manha,161.0,259.0,Sim
+5319,Segunda Via,Manha,143.0,273.0,Nao
+5320,Segunda Via,Manha,51.0,260.0,Sim
+5321,Falta de Energia,Manha,266.0,266.0,Nao
+5322,Segunda Via,Tarde,53.0,128.0,Sim
+5323,Segunda Via,Manha,178.0,171.0,Sim
+5324,Segunda Via,Manha,28.0,140.0,Sim
+5325,Ouvidoria,Manha,260.0,472.0,Sim
+5326,Falta de Energia,Manha,187.0,271.0,Nao
+5327,Ouvidoria,Manha,202.0,400.0,Sim
+5328,Segunda Via,Manha,147.0,210.0,Sim
+5329,Segunda Via,Tarde,157.0,175.0,Sim
+5330,Religacao,Tarde,124.0,198.0,Sim
+5331,Segunda Via,Manha,155.0,201.0,Sim
+5332,Falta de Energia,Tarde,312.0,282.0,Sim
+5333,Segunda Via,Manha,155.0,203.0,Sim
+5334,Falta de Energia,Manha,310.0,327.0,Sim
+5335,Ouvidoria,Manha,249.0,433.0,Sim
+5336,Falta de Energia,Tarde,321.0,254.0,Sim
+5337,Ouvidoria,Tarde,271.0,384.0,Sim
+5338,Segunda Via,Manha,230.0,201.0,Sim
+5339,Religacao,Tarde,177.0,180.0,Sim
+5340,Segunda Via,Manha,150.0,274.0,Nao
+5341,Falta de Energia,Noite,60.0,321.0,Sim
+5342,Ouvidoria,Manha,188.0,434.0,Sim
+5343,Segunda Via,Tarde,77.0,119.0,Sim
+5344,Segunda Via,Manha,211.0,154.0,Sim
+5345,Ouvidoria,Manha,226.0,388.0,Sim
+5346,Segunda Via,Manha,103.0,76.0,Sim
+5347,Segunda Via,Manha,146.0,110.0,Sim
+5348,Falta de Energia,Tarde,215.0,389.0,Nao
+5349,Falta de Energia,Noite,158.0,243.0,Sim
+5350,Religacao,Noite,75.0,266.0,Sim
+5351,Falta de Energia,Manha,333.0,368.0,Sim
+5352,Segunda Via,Manha,242.0,150.0,Sim
+5353,Segunda Via,Manha,153.0,198.0,Sim
+5354,Segunda Via,Noite,116.0,164.0,Sim
+5355,Segunda Via,Tarde,183.0,153.0,Sim
+5356,Falta de Energia,Manha,256.0,372.0,Sim
+5357,Religacao,Noite,162.0,237.0,Sim
+5358,Falta de Energia,Noite,149.0,178.0,Sim
+5359,Segunda Via,Manha,49.0,107.0,Sim
+5360,Falta de Energia,Noite,175.0,294.0,Sim
+5361,Falta de Energia,Tarde,314.0,354.0,Sim
+5362,Religacao,Tarde,172.0,211.0,Nao
+5363,Ouvidoria,Tarde,153.0,496.0,Sim
+5364,Falta de Energia,Noite,242.0,193.0,Sim
+5365,Falta de Energia,Tarde,321.0,266.0,Sim
+5366,Religacao,Tarde,128.0,255.0,Sim
+5367,Segunda Via,Tarde,168.0,151.0,Sim
+5368,Ouvidoria,Noite,310.0,372.0,Sim
+5369,Falta de Energia,Manha,261.0,353.0,Sim
+5370,Falta de Energia,Noite,228.0,227.0,Sim
+5371,Religacao,Manha,166.0,213.0,Nao
+5372,Religacao,Manha,126.0,235.0,Sim
+5373,Ouvidoria,Manha,175.0,308.0,Sim
+5374,Falta de Energia,Noite,273.0,300.0,Sim
+5375,Falta de Energia,Tarde,283.0,315.0,Sim
+5376,Falta de Energia,Manha,270.0,320.0,Sim
+5377,Ouvidoria,Manha,361.0,483.0,Sim
+5378,Segunda Via,Tarde,118.0,,Sim
+5379,Segunda Via,Manha,170.0,226.0,Sim
+5380,Falta de Energia,Noite,266.0,319.0,Nao
+5381,Falta de Energia,Manha,247.0,270.0,Nao
+5382,Falta de Energia,Tarde,202.0,236.0,Sim
+5383,Religacao,Manha,179.0,318.0,Sim
+5384,Falta de Energia,Tarde,198.0,191.0,Sim
+5385,Religacao,Noite,155.0,300.0,Nao
+5386,Segunda Via,Tarde,150.0,179.0,Sim
+5387,Falta de Energia,Tarde,225.0,370.0,Nao
+5388,Falta de Energia,Tarde,140.0,251.0,Sim
+5389,Falta de Energia,Manha,250.0,200.0,Sim
+5390,Religacao,Tarde,108.0,270.0,Sim
+5391,Segunda Via,Tarde,111.0,207.0,Sim
+5392,Religacao,Tarde,198.0,301.0,Nao
+5393,Segunda Via,Tarde,220.0,177.0,Sim
+5394,Falta de Energia,Tarde,332.0,289.0,Nao
+5395,Religacao,Manha,133.0,236.0,Sim
+5396,Ouvidoria,Manha,260.0,441.0,Sim
+5397,Falta de Energia,Manha,251.0,229.0,Sim
+5398,Segunda Via,Manha,174.0,169.0,Sim
+5399,Ouvidoria,Noite,291.0,430.0,Nao
+5400,Segunda Via,Tarde,176.0,273.0,Nao
+5401,Falta de Energia,Manha,307.0,283.0,Sim
+5402,Falta de Energia,Noite,200.0,240.0,Sim
+5403,Falta de Energia,Manha,247.0,407.0,Sim
+5404,Ouvidoria,Manha,239.0,432.0,Sim
+5405,Religacao,Manha,244.0,312.0,Sim
+5406,Falta de Energia,Manha,373.0,257.0,Sim
+5407,Segunda Via,Tarde,174.0,75.0,Sim
+5408,Falta de Energia,Manha,277.0,280.0,Sim
+5409,Falta de Energia,Tarde,258.0,331.0,Sim
+5410,Segunda Via,Noite,149.0,216.0,Sim
+5411,Falta de Energia,Tarde,,359.0,Sim
+5412,Religacao,Manha,324.0,204.0,Sim
+5413,Falta de Energia,Tarde,210.0,305.0,Nao
+5414,Falta de Energia,Noite,148.0,195.0,Sim
+5415,Falta de Energia,Manha,339.0,228.0,Sim
+5416,Falta de Energia,Manha,334.0,268.0,Nao
+5417,Ouvidoria,Manha,316.0,402.0,Sim
+5418,Religacao,Tarde,282.0,323.0,Sim
+5419,Segunda Via,Manha,157.0,205.0,Sim
+5420,Religacao,Manha,258.0,330.0,Sim
+5421,Falta de Energia,Manha,228.0,187.0,Sim
+5422,Falta de Energia,Noite,297.0,311.0,Sim
+5423,Segunda Via,Tarde,135.0,93.0,Sim
+5424,Religacao,Manha,204.0,302.0,Sim
+5425,Segunda Via,Manha,104.0,143.0,Sim
+5426,Falta de Energia,Manha,364.0,312.0,Sim
+5427,Falta de Energia,Tarde,314.0,344.0,Nao
+5428,Ouvidoria,Manha,292.0,411.0,Sim
+5429,Segunda Via,Tarde,66.0,100.0,Sim
+5430,Ouvidoria,Tarde,189.0,358.0,Sim
+5431,Falta de Energia,Noite,285.0,230.0,Nao
+5432,Religacao,Noite,143.0,196.0,Sim
+5433,Falta de Energia,Manha,295.0,262.0,Sim
+5434,Segunda Via,Noite,124.0,207.0,Nao
+5435,Segunda Via,Noite,81.0,45.0,Nao
+5436,Falta de Energia,Noite,285.0,457.0,Nao
+5437,Ouvidoria,Tarde,118.0,399.0,Sim
+5438,Segunda Via,Tarde,230.0,174.0,Sim
+5439,Falta de Energia,Manha,372.0,258.0,Nao
+5440,Religacao,Tarde,211.0,222.0,Sim
+5441,Falta de Energia,Manha,327.0,276.0,Nao
+5442,Segunda Via,Tarde,133.0,118.0,Sim
+5443,Religacao,Manha,312.0,323.0,Nao
+5444,Ouvidoria,Tarde,197.0,395.0,Nao
+5445,Segunda Via,Manha,112.0,171.0,Nao
+5446,Segunda Via,Tarde,163.0,141.0,Sim
+5447,Ouvidoria,Manha,226.0,599.0,Sim
+5448,Falta de Energia,Manha,267.0,266.0,Sim
+5449,Falta de Energia,Manha,376.0,337.0,Sim
+5450,Religacao,Tarde,72.0,329.0,Sim
+5451,Segunda Via,Manha,203.0,107.0,Nao
+5452,Falta de Energia,Manha,225.0,252.0,Sim
+5453,Ouvidoria,Tarde,239.0,347.0,Sim
+5454,Ouvidoria,Tarde,256.0,440.0,Sim
+5455,Ouvidoria,Manha,272.0,449.0,Sim
+5456,Religacao,Noite,63.0,321.0,Sim
+5457,Religacao,Manha,212.0,201.0,Sim
+5458,Ouvidoria,Noite,227.0,423.0,Nao
+5459,Segunda Via,Manha,273.0,150.0,Nao
+5460,Ouvidoria,Manha,272.0,448.0,Sim
+5461,Segunda Via,Noite,37.0,45.0,Sim
+5462,Falta de Energia,Manha,239.0,427.0,Nao
+5463,Segunda Via,Noite,52.0,136.0,Sim
+5464,Falta de Energia,Tarde,331.0,361.0,Sim
+5465,Ouvidoria,Tarde,274.0,360.0,Nao
+5466,Falta de Energia,Manha,193.0,326.0,Nao
+5467,Falta de Energia,Manha,253.0,273.0,Sim
+5468,Falta de Energia,Manha,359.0,275.0,Nao
+5469,Religacao,Manha,160.0,354.0,Sim
+5470,Religacao,Manha,239.0,371.0,Sim
+5471,Religacao,Manha,191.0,194.0,Sim
+5472,Ouvidoria,Tarde,242.0,397.0,Nao
+5473,Religacao,Manha,182.0,170.0,Sim
+5474,Segunda Via,Manha,87.0,261.0,Nao
+5475,Religacao,Tarde,130.0,315.0,Sim
+5476,Religacao,Manha,233.0,304.0,Sim
+5477,Falta de Energia,Noite,303.0,235.0,Sim
+5478,Falta de Energia,Manha,273.0,321.0,Nao
+5479,Segunda Via,Manha,189.0,155.0,Nao
+5480,Segunda Via,Manha,194.0,148.0,Sim
+5004,Segunda Via,Manha,117.0,209.0,Sim
+5072,Ouvidoria,Tarde,308.0,353.0,Sim
+5185,Religacao,Noite,178.0,277.0,Sim
